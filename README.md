@@ -31,7 +31,7 @@ The analysis combines:
 - The analysed network has a **diameter of 3** and a **radius of 2**.
 - High passenger traffic does not necessarily imply a central network position.
 - PageRank was the strongest predictor in the reported feature-ranking analysis; passenger numbers contributed comparatively little.
-- On the 2022 test data, degree centrality predictions achieved **R² ≈ 0.851**, while betweenness centrality predictions achieved **R² ≈ 0.420**.
+- On the 2022 test data, degree centrality predictions achieved **R² ≈ 0.851**.
 
 ## Limitations
 
